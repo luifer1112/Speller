@@ -44,3 +44,14 @@ Compile the project using `make`:
 
 ```bash
 make speller
+
+Execute the spell checker on a text file using a dictionary:
+
+./speller dictionaries/large texts/lalaland.txt
+
+To verify that all dynamically allocated nodes in load() are correctly freed by unload(), execute:
+
+valgrind --leak-check=full ./speller dictionaries/small texts/cat.txt
+
+A successful execution must report:
+All heap blocks were freed -- no leaks are possible.
